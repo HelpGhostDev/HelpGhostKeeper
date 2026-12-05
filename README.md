@@ -11,7 +11,7 @@ Keeper vault ──(KSM app, folders you shared)──► keeper-lookup ──�
                                     decrypts in memory, returns:
                                     recordUid · title · recordType · url
                                     folderUid · folderName · deepLink
-                                    username (opt-in)
+                                    revision · username (opt-in)
 ```
 
 A `KeeperRecordSummary` has no member for a password, notes, custom field, TOTP or attachment. The

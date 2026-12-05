@@ -45,5 +45,6 @@ export function toRecordSummary(
     folderName: folderNames.get(folderUid) ?? "",
     deepLink: `https://${hostname}/vault/#detail/${record.recordUid}`,
     ...(username !== undefined ? { username } : {}),
+    revision: record.revision,
   }
 }

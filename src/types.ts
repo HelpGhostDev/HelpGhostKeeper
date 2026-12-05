@@ -13,6 +13,7 @@ export const KEEPER_RECORD_SUMMARY_KEYS = [
   "folderName",
   "deepLink",
   "username",
+  "revision",
 ] as const
 
 export interface KeeperRecordSummary {
@@ -26,6 +27,8 @@ export interface KeeperRecordSummary {
   deepLink: string
   /** Present only when the lookup was created with `includeUsername: true`. */
   username?: string
+  /** Keeper's change counter for the record: it moves whenever the record is edited. Not a date. */
+  revision: number
 }
 
 export interface KeeperFolderSummary {

@@ -116,6 +116,7 @@ describe("createKeeperLookup", () => {
       folderName: "Contoso",
       deepLink: "https://keepersecurity.com/vault/#detail/r-dc01",
       username: "contoso\\admin",
+      revision: 1,
     })
     expect(await lookup.get("nope")).toBeNull()
   })

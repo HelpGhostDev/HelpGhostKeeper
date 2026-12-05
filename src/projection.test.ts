@@ -56,7 +56,6 @@ describe("toRecordSummary", () => {
     const record = fixtureRecord()
     const summary = toRecordSummary(record, { folderNames, hostname: "keepersecurity.com", includeUsername: false })
     expect(summary).not.toHaveProperty("data")
-    expect(summary).not.toHaveProperty("revision")
     expect(summary).not.toHaveProperty("files")
     expect(Object.keys(summary).every((key) => (KEEPER_RECORD_SUMMARY_KEYS as readonly string[]).includes(key))).toBe(true)
   })
@@ -96,6 +95,7 @@ describe("toRecordSummary", () => {
       folderUid: "",
       folderName: "",
       deepLink: "https://keepersecurity.com/vault/#detail/rec-2",
+      revision: 1,
     })
   })
 })
